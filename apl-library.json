@@ -1,20 +1,20 @@
 {
-  "name": "pylib_free",
-  "package": "pylib-free",
-  "version": "1.0.0",
-  "title": "مكتبة pylib_free — مكتبة pylib_free للغة APL للغة APL",
-  "description": "مكتبة pylib_free للغة APL. كلمات عربية للغة APL تلف حزمة pylib_free.",
-  "entry": "pylib_free_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pylib-free"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pylib_free"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pylib_free"
+ "name": "pylib_free",
+ "package": "pylib-free",
+ "version": "1.0.0",
+ "title": "مكتبة pylib_free للغة APL",
+ "description": "مكتبة pylib_free للغة APL. كلمات عربية للغة APL تلف حزمة pylib_free.",
+ "entry": "pylib_free_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pylib-free"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pylib_free"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pylib_free"
 }
